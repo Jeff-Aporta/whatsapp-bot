@@ -1,0 +1,27 @@
+# Bases de datos SQLite: NUNCA se versionan.
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.sqlite-journal
+
+# Secretos: NUNCA en el repo (ni en un .md, ni en un log).
+.env
+.env.*
+secrets.json
+secrets.*.json
+*.pem
+*.key
+*.p12
+
+# Temporales.
+tmp/
+.tmp/
+*.tmp
+*.bak
+.DS_Store
+
+# Logs.
+*.log
+logs/

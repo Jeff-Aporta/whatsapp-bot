@@ -1,0 +1,36 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@std/assert@1": "1.0.19",
+    "jsr:@std/internal@^1.0.12": "1.0.14",
+    "npm:zod@4.6.7": "4.6.7"
+  },
+  "jsr": {
+    "@std/assert@1.0.19": {
+      "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
+      "dependencies": [
+        "jsr:@std/internal"
+      ]
+    },
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
+    }
+  },
+  "npm": {
+    "zod@4.6.7": {
+      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="
+    }
+  },
+  "remote": {
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/deno-utils@58ed5eeb3592c92f2798fd8b5402163fd5c0a44b/ia-gratis/estado.mjs": "3ac519352c51f4b77b3cb5bcff4e78a26e4bfba4e9f4b88cabf4062db10c0ae9",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/deno-utils@58ed5eeb3592c92f2798fd8b5402163fd5c0a44b/ia-gratis/llaves.mjs": "b0ef38c637fcf22f829b105a293666670c9fc2b07cb0e69e60cd62616324de59",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/deno-utils@58ed5eeb3592c92f2798fd8b5402163fd5c0a44b/ia-gratis/mod.mjs": "eb97a2f5df71870eafe227fb9ad09ea438cc4321e79008a677bd686ca3b148c2",
+    "https://cdn.jsdelivr.net/gh/Jeff-Aporta/deno-utils@58ed5eeb3592c92f2798fd8b5402163fd5c0a44b/reintentos/reintentar.mjs": "d21af5b6069c311ce7f6d5f2f0b138151ef6e116fcf56c2c9d15812c962a8b0f"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/assert@1",
+      "npm:zod@4.6.7"
+    ]
+  }
+}
