@@ -65,7 +65,30 @@ Y también se puede importar un fichero suelto sin mapa de imports:
 import { firmaValida } from "https://cdn.jsdelivr.net/gh/Jeff-Aporta/whatsapp-bot@2e30b1b0a4587ecf9a9e5716f801c52cca150daa/src/firma.ts";
 ```
 
-### 2. Por `git+https`, con el SHA
+### 2. Por el repo, con el SHA (sin la CDN)
+
+**Aviso importante**: **Deno 2 retiró el esquema `git+https`** para las dependencias (en Deno 2.9 no se resuelve: `Unsupported scheme "git+https"`). Por eso el consumo por git se hace de una de estas dos formas:
+
+**a) La URL cruda de GitHub, con el SHA** (el SHA va en la URL, no en una etiqueta):
+
+```ts
+import { crearEnviador } from "https://raw.githubusercontent.com/Jeff-Aporta/whatsapp-bot/2e30b1b0a4587ecf9a9e5716f801c52cca150daa/mod.ts";
+```
+
+**b) Clonando el repo** y importando por la ruta local:
+
+```bash
+git clone https://github.com/Jeff-Aporta/whatsapp-bot.git
+cd whatsapp-bot && git checkout 2e30b1b0a4587ecf9a9e5716f801c52cca150daa
+```
+
+```ts
+import { crearEnviador } from "./whatsapp-bot/mod.ts";
+```
+
+En los dos casos sigue haciendo falta la entrada `deno-utils/` del mapa de imports (la del primer apartado): los módulos de la librería usan el módulo compartido, y el mapa que se aplica es el del proyecto que consume.
+
+La forma antigua, con `git+https` (la que usaba Deno 1), era esta:
 
 ```json
 {
@@ -75,13 +98,9 @@ import { firmaValida } from "https://cdn.jsdelivr.net/gh/Jeff-Aporta/whatsapp-bo
 }
 ```
 
-```ts
-import { crearEnviador } from "whatsapp-bot/mod.ts";
-```
+Con Deno 2 **no** se resuelve; con Deno 1, sí. El SHA va en la URL, no en una etiqueta.
 
-El SHA va en la URL, no en una etiqueta: `git+https://github.com/Jeff-Aporta/whatsapp-bot@2e30b1b0a4587ecf9a9e5716f801c52cca150daa/mod.ts`.
-
-### 3. Clonando el repo
+### 3. Clonando el repo para trabajar con él
 
 ```bash
 git clone https://github.com/Jeff-Aporta/whatsapp-bot.git
