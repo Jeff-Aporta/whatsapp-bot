@@ -1,3 +1,8 @@
+---
+title: whatsapp-bot — utilidades de envío de WhatsApp para Deno
+description: "Librería pública de utilidades para la Cloud API de Meta (WhatsApp) desde Deno: el cliente que manda mensajes y plantillas, los medios, la firma del webhook, el registro de intentos y las herramientas generales."
+---
+
 # whatsapp-bot — utilidades de envío de WhatsApp para Deno
 
 **Repo público** de utilidades para hablar con la **Cloud API de Meta (WhatsApp)** desde Deno: el cliente que manda mensajes y plantillas, la subida y la descarga de medios, la verificación de la firma del webhook, el registro de intentos y las herramientas generales (entorno, logs, formatos,

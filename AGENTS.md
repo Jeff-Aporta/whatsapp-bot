@@ -2,6 +2,13 @@
 
 > **Lea este archivo ANTES de tocar nada.** Este repo es **PÚBLICO**: lo que se sube a GitHub lo lee cualquiera.
 
+<!-- INICIO ÍNDICE GENERADO POR migrar-agents.mjs -->
+## Documentación
+
+- [README](README.md) — Librería pública de utilidades para la Cloud API de Meta (WhatsApp) desde Deno: el cliente que manda mensajes y plantillas, los medios, la firma del webhook, el registro de intentos y las herramientas generales.
+
+<!-- FIN ÍNDICE GENERADO POR migrar-agents.mjs -->
+
 ## 1. Qué es este repo
 
 |             |                                                                                                                                                  |
@@ -15,6 +22,8 @@
 **Lo que NO es este repo**: el bot. El bot (el agente, las apps, el enrutador, la configuración) vive en su propio repo, aparte. Aquí solo está la parte que habla con Meta.
 
 **El plugin del canal** (las entidades `whatsapp_*`) NO está aquí: su casa canónica es el repo público [`Jeff-Aporta/muestralo-api-utils`](https://github.com/Jeff-Aporta/muestralo-api-utils). Aquí van las **utilerías**.
+
+**Estado del estándar `agents/`**: este repo es una **librería de código puro**: no tiene `specs/`, `skills/`, `runbooks/` ni `scripts/` de agentes, así que **no hay nada que mover** a `agents/` (y no se crea una carpeta vacía). Su único artefacto de agentes es este `AGENTS.md`, que hace de **índice maestro** de todos los `.md` del repo (cero huérfanos). Se aplica con la herramienta del estándar: `node /root/.dsh/repos/dsh-agentes/herramientas/migrar-agents.mjs <ruta-del-repo> --aplicar` y `--verificar-indice`.
 
 ## 2. Reglas duras (no negociables)
 
@@ -46,7 +55,7 @@
 | [`src/tipos.ts`](src/tipos.ts)               | Los tipos públicos del envío (`Envio`, `Decision`, `Enviador`).                                   |
 | [`tests/`](tests)                            | Las pruebas mínimas (caja negra de lo observable).                                                |
 
-## 4. Documentación
+## 4. Los documentos del repo
 
 - [`README.md`](README.md) — Qué es este repo y **cómo se consume** (por CDN y por `git+https`), con ejemplos.
 - [`AGENTS.md`](AGENTS.md) — Este archivo: las reglas y el índice.
